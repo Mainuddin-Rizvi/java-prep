@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="06-io-streams" />
+        <module name="10-concurrency-advanced" />
+        <module name="15-design-patterns" />
+        <module name="09-multithreading-basics" />
+        <module name="02-oop-concepts" />
+        <module name="03-exception-handling" />
+        <module name="07-nio" />
+        <module name="12-streams-api" />
+        <module name="17-modern-java" />
+        <module name="16-java9-modules" />
+        <module name="14-reflection-annotations" />
+        <module name="13-datetime-api" />
+        <module name="18-mini-projects" />
+        <module name="04-generics" />
+        <module name="01-core-basics" />
+        <module name="11-functional-programming" />
+        <module name="05-collections" />
+        <module name="08-serialization" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

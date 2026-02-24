@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/01-core-basics/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/01-core-basics/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-oop-concepts/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/02-oop-concepts/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-exception-handling/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/03-exception-handling/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/04-generics/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/04-generics/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05-collections/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/05-collections/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06-io-streams/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/06-io-streams/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07-nio/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/07-nio/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08-serialization/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/08-serialization/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09-multithreading-basics/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/09-multithreading-basics/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/10-concurrency-advanced/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/10-concurrency-advanced/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/11-functional-programming/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/11-functional-programming/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/12-streams-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/12-streams-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/13-datetime-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/13-datetime-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/14-reflection-annotations/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/14-reflection-annotations/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/15-design-patterns/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/15-design-patterns/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/16-java9-modules/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/16-java9-modules/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/17-modern-java/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/17-modern-java/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/18-mini-projects/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/18-mini-projects/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
